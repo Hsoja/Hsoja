@@ -1,17 +1,24 @@
 <h1 align="center">Hi, I'm Katherine 👋</h1>
 
-<h3 align="center">Software Engineering Student · ON, Canada 🇨🇦</h3>
+<p align="center">
+  <img src="assets/typing.svg" width="600" alt="Software Engineering Student. Building web apps and AI-powered tools. Security-first: tested, scanned, documented.">
+</p>
+
+<p align="center"><b>ON, Canada 🇨🇦</b></p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/katherine-gonz%C3%A1lez-455538314"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
+  <a href="https://hsoja.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-8F7BEA?style=for-the-badge&logo=githubpages&logoColor=white" alt="Visit my portfolio"></a>
+  <a href="https://github.com/Hsoja/Gloz"><img src="https://img.shields.io/badge/Gloz-View_repo-1F5FE0?style=for-the-badge&logo=github&logoColor=white" alt="View the Gloz repository"></a>
+</p>
+
+<p align="center">
+  <img src="assets/banner.svg" width="900" alt="Pixel art of a developer desk at night with a city skyline and a sleeping cat">
+</p>
 
 <p align="center">
   I build web apps and AI-powered tools with a <b>security-first</b> mindset,<br>
   learning by shipping real projects: from Python APIs to modern TypeScript front ends.
-  <br>
-  My website: https://hsoja.github.io/Portfolio/
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/katherine-gonz%C3%A1lez-455538314"><img src="https://img.shields.io/badge/LinkedIn-Katherine%20Gonz%C3%A1lez-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/Hsoja?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Hsoja-181717?style=flat&logo=github&logoColor=white" alt="GitHub repositories"></a>
 </p>
 
 ---
@@ -63,9 +70,9 @@
 | Project | What it is | Built with |
 | --- | --- | --- |
 | 🤖 **[Operativa.ia](https://hsoja.github.io/Operativa.ia/)** · [live site](https://hsoja.github.io/Operativa.ia/) | Multi-tenant AI operations platform for small service businesses: 24/7 lead capture on web and WhatsApp, coverage checks, deposit-backed booking and CASL-compliant reactivation. *Work in progress.* | Python · FastAPI · React · TypeScript · Streamlit |
-| 🏠 **[Gloz](https://github.com/Hsoja/Gloz)** | Secure property listings web app: search homes, create an account and keep a shortlist. | Python · Flask · SQLite · HTML/CSS/JS |
+| 🏠 **[Gloz](https://github.com/Hsoja/Gloz)** · [business concept](https://github.com/Hsoja/Gloz/blob/main/docs/BUSINESS.md) | Secure property listings web app: search and compare homes, estimate a monthly payment and keep a shortlist. Includes a draft business model for agents. | Python · Flask · SQLite · HTML/CSS/JS |
 | 📈 **[TradePro](https://github.com/Hsoja/TradePro)** · [live site](https://hsoja.github.io/TradePro/) | Market news portal with live prices, charts and an economic calendar in one fast static site. | Astro · TypeScript · GitHub Pages |
-| 📈 **[Quant-lab]([https://hsoja.github.io/quant-lab/])** · [live site](https://hsoja.github.io/quant-lab/) | Is a tool that separates what is actually verified in official reports with an exact citation from what is only a Monte Carlo simulated scenario, so you can decide based on facts and probabilities, not gut feelings. | Python · TypeScript · GitHub Pages · SEC EDGAR · XBRL · Monte Carlo · NumPy |
+| 🔬 **[Quant-lab](https://github.com/Hsoja/quant-lab)** · [live site](https://hsoja.github.io/quant-lab/) | A tool that separates what is actually verified in official reports with an exact citation from what is only a Monte Carlo simulated scenario, so you can decide based on facts and probabilities, not gut feelings. | Python · TypeScript · GitHub Pages · SEC EDGAR · XBRL · Monte Carlo · NumPy |
 
 <sub>Each project includes tests, automated security checks and a security report.</sub>
 
