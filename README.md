@@ -8,12 +8,20 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/katherine-gonz%C3%A1lez-455538314"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
-  <a href="https://hsoja.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-8F7BEA?style=for-the-badge&logo=githubpages&logoColor=white" alt="Visit my portfolio"></a>
-  <a href="https://github.com/Hsoja/Gloz"><img src="https://img.shields.io/badge/Gloz-View_repo-1F5FE0?style=for-the-badge&logo=github&logoColor=white" alt="View the Gloz repository"></a>
+  <a href="https://hsoja.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-8F7BEA?style=for-the-badge" alt="Visit my portfolio"></a>
 </p>
 
 <p align="center">
   <img src="assets/banner.svg" width="900" alt="Pixel art of a developer desk at night with a city skyline and a sleeping cat">
+</p>
+
+<p align="center"><b>🚀 Try my projects</b></p>
+
+<p align="center">
+  <a href="https://hsoja.github.io/Operativa.ia/"><img src="https://img.shields.io/badge/Operativa.ia-Live_site-009688?style=for-the-badge" alt="Open the Operativa.ia live site"></a>
+  <a href="https://hsoja.github.io/Gloz/"><img src="https://img.shields.io/badge/Gloz-Live_site-1F5FE0?style=for-the-badge" alt="Open the Gloz live demo"></a>
+  <a href="https://hsoja.github.io/TradePro/"><img src="https://img.shields.io/badge/TradePro-Live_site-BC52EE?style=for-the-badge" alt="Open the TradePro live site"></a>
+  <a href="https://hsoja.github.io/quant-lab/"><img src="https://img.shields.io/badge/Quant_Lab-Live_site-F2A65A?style=for-the-badge" alt="Open the Quant Lab live site"></a>
 </p>
 
 <p align="center">
