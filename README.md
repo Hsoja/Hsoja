@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/banner.svg" width="900" alt="Pixel art of a developer desk at night with a city skyline and a sleeping cat">
+  <img src="assets/pixel-room.gif" width="768" alt="Animated pixel art of a developer's room at night: neon sign, moon window, several screens, server racks, string lights, two dogs, a robot, a ghost, a dragon, an astronaut and a knight">
 </p>
 
 <p align="center"><b>🚀 Try my projects</b></p>
