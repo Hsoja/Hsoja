@@ -8,12 +8,14 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/katherine-gonz%C3%A1lez-455538314"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
-  <a href="https://hsoja.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-8F7BEA?style=for-the-badge" alt="Visit my portfolio"></a>
+  <a href="https://hsoja.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-C8963E?style=for-the-badge" alt="Visit my portfolio"></a>
 </p>
 
 <p align="center">
-  <img src="assets/office-2026.gif" width="800" alt="Animated pixel art of an isometric office: four wings around a green courtyard with a fountain, small robots walking, sleeping in pods and working at desks">
+  <a href="https://hsoja.github.io/Portfolio/"><img src="assets/city.webp" width="100%" alt="Animated pixel art city: four glass office wings around a green courtyard with a glowing fountain and a small cottage. Robots and people walk, chat and work in every wing. Each wing is one of my projects."></a>
 </p>
+
+<p align="center"><sub>🏙️ My living portfolio: <a href="https://hsoja.github.io/Portfolio/">walk the city →</a></sub></p>
 
 <p align="center"><b>🚀 Try my projects</b></p>
 
