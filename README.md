@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/katherine-gonz%C3%A1lez-455538314"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
-  <a href="https://hsoja.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-C8963E?style=for-the-badge" alt="Visit my portfolio"></a>
+  <a href="https://hsoja.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-8F7BEA?style=for-the-badge" alt="Visit my portfolio"></a>
 </p>
 
 <p align="center">
