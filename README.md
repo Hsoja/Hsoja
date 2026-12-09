@@ -12,8 +12,10 @@
 </p>
 
 <p align="center">
-  <img src="assets/office-2026.gif" width="800" alt="Animated pixel art of an isometric office: four wings around a green courtyard with a fountain, small robots walking, sleeping in pods and working at desks">
+  <a href="https://hsoja.github.io/Portfolio/"><img src="assets/city.webp" width="100%" alt="Animated pixel art city: four glass office wings around a green courtyard with a glowing fountain and a small cottage. Robots and people walk, chat and work in every wing. Each wing is one of my projects."></a>
 </p>
+
+<p align="center"><sub>🏙️ My living portfolio: <a href="https://hsoja.github.io/Portfolio/">walk the city →</a></sub></p>
 
 <p align="center"><b>🚀 Try my projects</b></p>
 

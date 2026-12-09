@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 44" width="600" height="44" role="img" aria-label="Software Engineering Student. Building web apps and AI-powered tools. Security-first: tested, scanned, documented">
-<style>text{font:bold 20px monospace;fill:#8f7bea}.l{opacity:0;animation:s 12s infinite}.l:first-of-type{animation-name:s}@keyframes s{0%{opacity:0;clip-path:inset(0 100% 0 0)}2%{opacity:1}14%{opacity:1;clip-path:inset(0 0 0 0)}31%{opacity:1;clip-path:inset(0 0 0 0)}33%,100%{opacity:0}}@media (prefers-reduced-motion:reduce){.l{animation:none}.l:first-of-type{opacity:1}}</style>
+<style>text{font:bold 20px monospace;fill:#78b94f}.l{opacity:0;animation:s 12s infinite}.l:first-of-type{animation-name:s}@keyframes s{0%{opacity:0;clip-path:inset(0 100% 0 0)}2%{opacity:1}14%{opacity:1;clip-path:inset(0 0 0 0)}31%{opacity:1;clip-path:inset(0 0 0 0)}33%,100%{opacity:0}}@media (prefers-reduced-motion:reduce){.l{animation:none}.l:first-of-type{opacity:1}}</style>
 <text class="l" x="300" y="28" text-anchor="middle" style="animation-delay:0s">Software Engineering Student</text>
 <text class="l" x="300" y="28" text-anchor="middle" style="animation-delay:4s">Building web apps and AI-powered tools</text>
 <text class="l" x="300" y="28" text-anchor="middle" style="animation-delay:8s">Security-first: tested, scanned, documented</text>
