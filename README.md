@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/pixel-room.gif" width="800" alt="Animated pixel art of an isometric office: four wings around a green courtyard with a fountain, small robots walking, sleeping in pods and working at desks">
+  <img src="assets/office-2026.gif" width="800" alt="Animated pixel art of an isometric office: four wings around a green courtyard with a fountain, small robots walking, sleeping in pods and working at desks">
 </p>
 
 <p align="center"><b>🚀 Try my projects</b></p>
