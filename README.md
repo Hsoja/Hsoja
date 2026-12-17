@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://hsoja.github.io/Portfolio/"><img src="assets/city-float8.webp" width="100%" alt="Animated pixel art city floating in the night sky: a tower with a glowing fountain in the middle and four office wings, one per project, plus a next-project wing. Robots and people walk, chat and work in every wing.""></a>
+  <a href="https://hsoja.github.io/Portfolio/"><img src="assets/city-cerezos.webp" width="100%" alt="Animated pixel art floating city in a cherry blossom sky: a mansion with a fountain in the middle and four office wings, one per project, with residents walking and chatting, pink trees swaying in the wind and a koi pond."></a>
 </p>
 
 <p align="center"><b>🚀 Try my projects</b></p>
