@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://hsoja-portfolio.pages.dev/"><img src="assets/city-cerezos.webp" width="100%" alt="Animated pixel art floating city in a cherry blossom sky: a mansion with a fountain in the middle and four office wings, one per project, with residents walking and chatting, pink trees swaying in the wind and a koi pond."></a>
+  <a href="https://hsoja-portfolio.pages.dev/"><img src="assets/city-cerezos-v2.webp" width="100%" alt="Animated floating city in a cherry blossom sky: a mansion with a fountain in the middle and four office wings, one per project, with people, robots and dogs walking, working and chatting, pink trees swaying in the wind and a koi pond."></a>
 </p>
 
 <p align="center"><b>🚀 Try my projects</b></p>
