@@ -21,7 +21,7 @@
   <a href="https://hsoja.github.io/Operativa.ia/"><img src="https://img.shields.io/badge/Operativa.ia-Live_site-009688?style=for-the-badge" alt="Open the Operativa.ia live site"></a>
   <a href="https://hsoja.github.io/Gloz/"><img src="https://img.shields.io/badge/Gloz-Live_site-1F5FE0?style=for-the-badge" alt="Open the Gloz live demo"></a>
   <a href="https://hsoja.github.io/TradePro/"><img src="https://img.shields.io/badge/TradePro-Live_site-BC52EE?style=for-the-badge" alt="Open the TradePro live site"></a>
-  <a href="https://hsoja.github.io/quant-lab/"><img src="https://img.shields.io/badge/Quant_Lab-Live_site-F2A65A?style=for-the-badge" alt="Open the Quant Lab live site"></a>
+  <a href="https://hsoja-quant-lab.pages.dev/"><img src="https://img.shields.io/badge/Quant_Lab-Live_site-F2A65A?style=for-the-badge" alt="Open the Quant Lab live site"></a>
 </p>
 
 <p align="center">
@@ -80,7 +80,7 @@
 | 🤖 **[Operativa.ia](https://hsoja.github.io/Operativa.ia/)** · [live site](https://hsoja.github.io/Operativa.ia/) | Multi-tenant AI operations platform for small service businesses: 24/7 lead capture on web and WhatsApp, coverage checks, deposit-backed booking and CASL-compliant reactivation. *Work in progress.* | Python · FastAPI · React · TypeScript · Streamlit |
 | 🏠 **[Gloz](https://github.com/Hsoja/Gloz)** · [live site](https://hsoja.github.io/Gloz/) · [business concept](https://github.com/Hsoja/Gloz/blob/main/docs/BUSINESS.md) | Secure property listings web app: search and compare homes, estimate a monthly payment and keep a shortlist. The live site is a read-only demo without accounts. Includes a draft business model for agents. | Python · Flask · SQLite · HTML/CSS/JS |
 | 📈 **[TradePro](https://github.com/Hsoja/TradePro)** · [live site](https://hsoja.github.io/TradePro/) | Market news portal with live prices, charts and an economic calendar in one fast static site. | Astro · TypeScript · GitHub Pages |
-| 🔬 **[Quant-lab](https://github.com/Hsoja/quant-lab)** · [live site](https://hsoja.github.io/quant-lab/) | A tool that separates what is actually verified in official reports with an exact citation from what is only a Monte Carlo simulated scenario, so you can decide based on facts and probabilities, not gut feelings. | Python · TypeScript · GitHub Pages · SEC EDGAR · XBRL · Monte Carlo · NumPy |
+| 🔬 **[Quant-lab](https://github.com/Hsoja/quant-lab)** · [live site](https://hsoja-quant-lab.pages.dev/) | A tool that separates what is actually verified in official reports with an exact citation from what is only a Monte Carlo simulated scenario, so you can decide based on facts and probabilities, not gut feelings. | Python · TypeScript · GitHub Pages · SEC EDGAR · XBRL · Monte Carlo · NumPy |
 
 <sub>Each project includes tests, automated security checks and a security report.</sub>
 
